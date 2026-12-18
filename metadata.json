@@ -1,0 +1,6 @@
+{
+  "name": "BSCU 교수 자료 허브",
+  "description": "@bscu.ac.kr 지정 교수진 전용 Google Drive 연동 HWP·PDF·Excel·PPT 자료 공유 및 공동 수정 플랫폼",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
